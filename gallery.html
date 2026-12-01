@@ -9,6 +9,7 @@
     <meta property="og:title" content="Gallery - Sanmat School of Nursing &amp; Medical Research">
     <meta property="og:description" content="View campus, labs, classrooms, and student life at Sanmat School of Nursing &amp; Medical Research.">
     <meta property="og:image" content="https://ssnmr.in/media/Hero.webp">
+    <meta property="og:url" content="https://ssnmr.in/gallery.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Sanmat School of Nursing &amp; Medical Research">
     <meta property="og:locale" content="en_IN">
@@ -24,6 +25,26 @@
     <link rel="stylesheet" href="Layout.css">
     <link rel="stylesheet" href="Components.css">
     <link rel="stylesheet" href="Gallery.css">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://ssnmr.in/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Gallery",
+      "item": "https://ssnmr.in/gallery.html"
+    }
+  ]
+}
+    </script>
 </head>
 <body>
     <!-- Header -->
@@ -66,6 +87,7 @@
             </ul>
         </div>
     </nav>
+    <main id="main-content">
 
     <!-- Hero Section -->
     <section class="hero hero-short">
@@ -146,6 +168,8 @@
         </div>
     </section>
 
+    </main>
+
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
@@ -178,7 +202,7 @@
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
     <script type="module" src="firebase-init.js"></script>
 </body>
 </html>

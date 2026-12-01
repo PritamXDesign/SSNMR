@@ -9,6 +9,7 @@
     <meta property="og:title" content="Courses - Sanmat School of Nursing &amp; Medical Research">
     <meta property="og:description" content="ANM, GNM, and B.Sc Nursing programs with eligibility details and training highlights at SSNMR Dumka.">
     <meta property="og:image" content="https://ssnmr.in/media/Hero.webp">
+    <meta property="og:url" content="https://ssnmr.in/courses.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Sanmat School of Nursing &amp; Medical Research">
     <meta property="og:locale" content="en_IN">
@@ -24,6 +25,64 @@
     <link rel="stylesheet" href="Layout.css">
     <link rel="stylesheet" href="Components.css">
     <link rel="stylesheet" href="Courses.css">
+    <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://ssnmr.in/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Courses",
+        "item": "https://ssnmr.in/courses.html"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "itemListElement": [
+      {
+        "@type": "Course",
+        "name": "Auxiliary Nurse Midwife (ANM)",
+        "description": "2-year JNRC-approved ANM nursing program in Dumka, Jharkhand.",
+        "provider": {
+          "@type": "CollegeOrUniversity",
+          "name": "Sanmat School of Nursing & Medical Research",
+          "sameAs": "https://ssnmr.in/"
+        }
+      },
+      {
+        "@type": "Course",
+        "name": "General Nursing & Midwifery (GNM)",
+        "description": "3-year clinical nursing diploma program in Dumka, Jharkhand.",
+        "provider": {
+          "@type": "CollegeOrUniversity",
+          "name": "Sanmat School of Nursing & Medical Research",
+          "sameAs": "https://ssnmr.in/"
+        }
+      },
+      {
+        "@type": "Course",
+        "name": "Bachelor of Science in Nursing (B.Sc. Nursing)",
+        "description": "4-year undergraduate nursing degree affiliated to SKMU, Dumka.",
+        "provider": {
+          "@type": "CollegeOrUniversity",
+          "name": "Sanmat School of Nursing & Medical Research",
+          "sameAs": "https://ssnmr.in/"
+        }
+      }
+    ]
+  }
+]
+    </script>
 </head>
 <body>
     <!-- Header -->
@@ -66,6 +125,7 @@
             </ul>
         </div>
     </nav>
+    <main id="main-content">
 
     <!-- Hero Section -->
     <section class="hero hero-short">
@@ -262,11 +322,11 @@
                     </div>
                     <div class="bsc-stats">
                         <div class="stat">
-                            <h1>4</h1>
+                            <span class="stat-value">4</span>
                             <p>Years<br>Full-time Undergraduate Program</p>
                         </div>
                         <div class="stat">
-                            <h1>100%</h1>
+                            <span class="stat-value">100%</span>
                             <p>Placement Assistance</p>
                         </div>
                     </div>
@@ -389,6 +449,8 @@
         </div>
     </section>
 
+    </main>
+
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
@@ -421,7 +483,7 @@
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
     <script type="module" src="firebase-init.js"></script>
 </body>
 </html>

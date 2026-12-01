@@ -1,2 +1,6 @@
 User-agent: *
+Allow: /
 Disallow: /server/
+Disallow: /functions/
+
+Sitemap: https://ssnmr.in/sitemap.xml
