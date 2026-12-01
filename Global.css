@@ -1,24 +1,24 @@
 :root {
-  --navy: #2c3e50;
-  --navy-deep: #1f2a44;
+  --navy: #1b2a4a;
+  --navy-deep: #0f172a;
   --maroon: #9d193d;
   --maroon-dark: #7d1230;
   --gold: #f2b705;
-  --gold-soft: #fff4d8;
-  --white: #fcfbfa;
+  --gold-soft: #fef9e7;
+  --white: #f8fafc;
   --surface: #ffffff;
-  --beige: #f3ede4;
-  --charcoal: #374151;
-  --text-muted: #6b7280;
-  --border-subtle: rgba(44, 62, 80, 0.1);
+  --beige: #f4efe6;
+  --charcoal: #334155;
+  --text-muted: #64748b;
+  --border-subtle: #e2e8f0;
   --radius-sm: 10px;
   --radius-md: 16px;
   --radius-lg: 22px;
   --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
-  --shadow-sm: 0 4px 16px rgba(31, 42, 68, 0.08);
-  --shadow-md: 0 12px 32px rgba(31, 42, 68, 0.12);
-  --shadow-lg: 0 20px 48px rgba(31, 42, 68, 0.16);
-  --soft-shadow: 0 14px 40px rgba(44, 62, 80, 0.12);
+  --shadow-sm: 0 2px 10px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 12px 28px -6px rgba(15, 23, 42, 0.1);
+  --shadow-lg: 0 24px 48px -12px rgba(15, 23, 42, 0.15);
+  --soft-shadow: 0 14px 36px -8px rgba(15, 23, 42, 0.12);
 }
 
 html {
@@ -31,11 +31,11 @@ html {
   padding: 0;
 }
 
-/* ========== Font Styles ========== */
+/* ========== Typography ========== */
 h1, h2, h3, h4, .brand-title, .institution-name, .section-title {
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  letter-spacing: -0.015em;
-  line-height: 1.22;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
 }
 
 body, p, ul, li, span, small, input, select, textarea, button {
@@ -43,17 +43,14 @@ body, p, ul, li, span, small, input, select, textarea, button {
 }
 
 body {
-  background: var(--white);
+  background-color: var(--white);
   background-image:
-    radial-gradient(circle at 8% 10%, rgba(242, 183, 5, 0.04), transparent 42%),
-    radial-gradient(circle at 92% 6%, rgba(157, 25, 61, 0.04), transparent 48%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='200' viewBox='0 0 280 200'%3E%3Cpath d='M10 120h54l12-20 18 42 20-58 20 50 14-16h120' fill='none' stroke='%232c3e50' stroke-opacity='0.03' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
-  background-repeat: no-repeat, no-repeat, repeat;
-  background-size: auto, auto, 360px 240px;
-  background-position: 0 0, 0 0, center;
+    radial-gradient(circle at 12% 8%, rgba(242, 183, 5, 0.05), transparent 38%),
+    radial-gradient(circle at 88% 4%, rgba(157, 25, 61, 0.04), transparent 42%);
+  background-repeat: no-repeat;
   color: var(--charcoal);
   line-height: 1.7;
-  font-size: 1.08rem;
+  font-size: 1.05rem;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -69,13 +66,13 @@ button:focus-visible,
 input:focus-visible,
 select:focus-visible,
 textarea:focus-visible {
-  outline: 3px solid rgba(242, 183, 5, 0.55);
+  outline: 3px solid rgba(242, 183, 5, 0.6);
   outline-offset: 2px;
 }
 
 ::selection {
   background: rgba(242, 183, 5, 0.35);
-  color: var(--navy);
+  color: var(--navy-deep);
 }
 
 img {
