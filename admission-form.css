@@ -1,0 +1,311 @@
+/* ===============================
+   ADMISSION FORM PAGE
+================================ */
+
+.admission-form-section {
+  padding: 90px 20px;
+  background: #f8fafc;
+}
+
+.form-title {
+  text-align: center;
+  font-size: 2.4rem;
+  font-weight: 900;
+  color: var(--navy);
+  margin-bottom: 6px;
+}
+
+.form-subtitle {
+  text-align: center;
+  color: #6b7280;
+  margin-bottom: 44px;
+  font-size: 1.05rem;
+}
+
+/* ===============================
+   STEP INDICATOR
+================================ */
+
+.form-steps-indicator {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 42px;
+}
+
+.form-steps-indicator .step {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #e5e7eb;
+  color: #374151;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.form-steps-indicator .step.active {
+  background: var(--maroon);
+  color: var(--white);
+}
+
+/* ===============================
+   FORM CARD
+================================ */
+
+.form-step {
+  display: none;
+  max-width: 720px;
+  margin: 0 auto;
+  background: var(--white);
+  padding: 42px 40px;
+  border-radius: 18px;
+  box-shadow: 0 22px 60px rgba(31,42,68,0.14);
+}
+
+.form-step.active {
+  display: block;
+}
+
+.form-step h2 {
+  font-size: 1.6rem;
+  font-weight: 900;
+  color: var(--maroon);
+  margin-bottom: 26px;
+}
+
+/* ===============================
+   FORM ELEMENTS
+================================ */
+
+.form-group {
+  margin-bottom: 22px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.sr-only-field {
+  position: absolute;
+  left: -9999px;
+  height: 0;
+  overflow: hidden;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 13px 14px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 0.95rem;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: var(--maroon);
+  box-shadow: 0 0 0 3px rgba(157,25,61,0.15);
+}
+
+/* Captcha */
+.captcha-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  background: #fff5df;
+  border: 1px solid rgba(242, 183, 5, 0.4);
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+}
+
+.captcha-question {
+  font-weight: 800;
+  color: var(--navy);
+  font-size: 1rem;
+}
+
+.captcha-refresh {
+  border: none;
+  background: var(--gold);
+  color: var(--navy);
+  font-weight: 700;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.captcha-refresh:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(44, 62, 80, 0.12);
+}
+
+.captcha-status {
+  margin-top: 8px;
+  font-size: 0.95rem;
+  color: #065f46;
+  font-weight: 600;
+}
+
+.captcha-status.is-error {
+  color: var(--maroon);
+}
+
+/* Checkbox */
+.form-group.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.form-group.checkbox input {
+  width: auto;
+}
+
+/* ===============================
+   FEE INFO BOX
+================================ */
+
+.fee-info {
+  background: var(--beige);
+  border-left: 6px solid var(--gold);
+  padding: 18px 20px;
+  border-radius: 12px;
+  margin-bottom: 24px;
+}
+
+.fee-info p {
+  margin: 0 0 6px 0;
+  color: var(--navy);
+  font-size: 1rem;
+}
+
+/* ===============================
+   ACTION BUTTONS
+================================ */
+
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 36px;
+  gap: 16px;
+}
+
+.form-status {
+  margin-top: 16px;
+  font-size: 0.96rem;
+  color: #065f46;
+  font-weight: 600;
+}
+
+.form-status.is-error {
+  color: var(--maroon);
+}
+
+.btn-next,
+.btn-back,
+.btn-submit {
+  padding: 0.7em 1.6em;
+  border-radius: 12px;
+  font-weight: 800;
+  font-size: 0.95rem;
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.2s, background 0.2s, color 0.2s, border-color 0.2s;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+}
+
+/* Primary */
+.btn-next,
+.btn-submit {
+  background: var(--maroon);
+  color: var(--white);
+}
+
+.btn-next:hover,
+.btn-submit:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(157,25,61,0.3);
+}
+
+/* Secondary */
+.btn-back {
+  background: #ffffff;
+  color: var(--navy);
+  border-color: #d6c8bb;
+}
+
+.btn-back:hover {
+  background: #f1ebe5;
+  border-color: #c8b8aa;
+}
+
+.btn-next:focus-visible,
+.btn-back:focus-visible,
+.btn-submit:focus-visible {
+  outline: 3px solid rgba(242, 183, 5, 0.4);
+  outline-offset: 2px;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 600px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .captcha-box {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .captcha-refresh {
+    width: 100%;
+    text-align: center;
+  }
+
+  .form-step {
+    padding: 32px 22px;
+  }
+
+  .form-title {
+    font-size: 1.9rem;
+  }
+
+  .form-step h2 {
+    font-size: 1.35rem;
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+
+  .btn-next,
+  .btn-back,
+  .btn-submit {
+    width: 100%;
+    text-align: center;
+  }
+}

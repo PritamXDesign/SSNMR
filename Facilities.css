@@ -1,0 +1,212 @@
+/* ===============================
+   FACILITIES PAGE BASE
+================================ */
+
+.facilities-page .content-section {
+  padding: 90px 0;
+}
+
+.facilities-page .section-heading {
+  max-width: 100%;
+  margin-bottom: 32px;
+}
+
+.facilities-page .section-title {
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: var(--navy);
+  margin-bottom: 10px;
+}
+
+.facilities-page .sub-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--maroon);
+  margin-bottom: 10px;
+}
+
+.facilities-page .section-lede {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #374151;
+  margin-top: 12px;
+  max-width: 100%;
+}
+
+/* ===============================
+   INTRO SPLIT
+================================ */
+
+.facility-split {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.facility-copy p {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: #374151;
+  margin-bottom: 22px;
+}
+
+.facility-highlights {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.facility-media {
+  align-self: stretch;
+}
+
+.facility-media .facility-image {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.facility-image {
+  width: 100%;
+  display: block;
+  border-radius: 18px;
+  box-shadow: 0 18px 40px rgba(31, 42, 68, 0.2);
+}
+
+/* ===============================
+   CARD GRID
+================================ */
+
+.facility-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 28px;
+}
+
+.facility-card {
+  background: var(--beige);
+  border-radius: 16px;
+  padding: 22px;
+  border-left: 6px solid var(--gold);
+  box-shadow: 0 6px 22px rgba(44, 62, 80, 0.12);
+}
+
+.facility-card h4 {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--maroon);
+  margin-bottom: 8px;
+}
+
+.facility-card p {
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: var(--navy);
+  margin: 0;
+}
+
+.facility-list {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: var(--navy);
+}
+
+.facility-list li {
+  margin-bottom: 6px;
+}
+
+/* ===============================
+   HOSTEL MEDIA CARDS
+================================ */
+
+.facility-media-grid {
+  margin-top: 36px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 26px;
+}
+
+.facility-media-card {
+  background: #ffffff;
+  padding: 0;
+  border-left: none;
+  overflow: hidden;
+  box-shadow: 0 10px 28px rgba(31, 42, 68, 0.14);
+  display: flex;
+  flex-direction: column;
+}
+
+.facility-media-card .facility-image {
+  border-radius: 0;
+  box-shadow: none;
+  height: 180px;
+  object-fit: cover;
+}
+
+.facility-media-body {
+  padding: 20px 18px 24px;
+}
+
+/* ===============================
+   NOTE / FOOTER TEXT
+================================ */
+
+.note {
+  margin: 56px auto 0;
+  background: var(--navy);
+  color: var(--white);
+  padding: clamp(18px, 4vw, 26px);
+  border-radius: 16px;
+  font-size: 1rem;
+  line-height: 1.7;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.22);
+  width: 100%;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 1000px) {
+  .facility-split {
+    grid-template-columns: 1fr;
+  }
+
+  .facility-media {
+    margin-top: 22px;
+  }
+}
+
+@media (max-width: 900px) {
+  .facility-highlights {
+    grid-template-columns: 1fr;
+  }
+
+  .facility-card {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 700px) {
+  .facilities-page .section-title {
+    font-size: 1.85rem;
+  }
+
+  .facilities-page .sub-title {
+    font-size: 1rem;
+  }
+
+  .facility-grid,
+  .facility-media-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .note {
+    font-size: 0.95rem;
+    padding: 18px 20px;
+  }
+}

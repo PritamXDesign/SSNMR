@@ -1,0 +1,362 @@
+/* ========== Contact Page Layout ========== */
+
+.contact-page .contact-section {
+  padding: 90px 0;
+}
+
+.contact-intro {
+  background: linear-gradient(135deg, #f7f1ea 0%, #ffffff 60%);
+}
+
+.contact-page .section-heading {
+  max-width: 920px;
+  margin-bottom: 32px;
+}
+
+.contact-page .section-title {
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: var(--navy);
+  margin-bottom: 10px;
+}
+
+.contact-page .section-lede {
+  font-size: 1.06rem;
+  line-height: 1.7;
+  color: #374151;
+}
+
+.contact-muted {
+  font-size: 0.98rem;
+  color: #6b7280;
+  margin-top: 8px;
+}
+
+/* ========== Top Cards ========== */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.contact-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 24px 22px;
+  border-top: 6px solid var(--gold);
+  box-shadow: 0 10px 24px rgba(44, 62, 80, 0.12);
+}
+
+.contact-card h3 {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--maroon);
+  margin-bottom: 12px;
+}
+
+.contact-card p {
+  margin: 0;
+  color: var(--navy);
+  line-height: 1.6;
+}
+
+.contact-card strong {
+  color: var(--navy);
+}
+
+.contact-card a {
+  color: var(--navy);
+  text-decoration: underline dotted;
+}
+
+.contact-card a:hover {
+  color: var(--maroon);
+  text-decoration: underline solid;
+}
+
+.contact-card--highlight {
+  background: linear-gradient(135deg, #233246 0%, #2c3e50 100%);
+  color: #ffffff;
+  border-top-color: var(--gold);
+}
+
+.contact-card--highlight h3,
+.contact-card--highlight p,
+.contact-card--highlight strong {
+  color: #ffffff;
+}
+
+.contact-card--highlight a:not(.btn-primary):not(.btn-secondary) {
+  color: var(--gold);
+}
+
+.contact-card--highlight .btn-primary {
+  background: var(--gold);
+  color: var(--navy);
+  border-color: var(--gold);
+}
+
+.contact-card--highlight .btn-primary:hover,
+.contact-card--highlight .btn-primary:focus {
+  background: #fff3cc;
+  color: var(--maroon);
+  border-color: #fff3cc;
+}
+
+.contact-card--highlight .contact-muted {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.contact-actions {
+  margin-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.contact-card--highlight .btn-secondary {
+  background: transparent;
+  color: var(--gold);
+  border-color: var(--gold);
+}
+
+.contact-card--highlight .btn-secondary:hover,
+.contact-card--highlight .btn-secondary:focus {
+  background: var(--gold);
+  color: var(--navy);
+  border-color: var(--gold);
+}
+
+/* ========== Lists ========== */
+
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 8px 0;
+  display: grid;
+  gap: 10px;
+}
+
+.contact-list li {
+  position: relative;
+  padding-left: 18px;
+  color: var(--navy);
+  line-height: 1.5;
+}
+
+.contact-list li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--maroon);
+}
+
+/* ========== Form + Map Split ========== */
+
+.contact-connect {
+  background: #ffffff;
+}
+
+.contact-split {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.contact-form-panel {
+  background: #f7f1ea;
+  border-radius: 20px;
+  padding: 32px;
+  box-shadow: 0 12px 28px rgba(44, 62, 80, 0.12);
+}
+
+.contact-form {
+  margin-top: 22px;
+  display: grid;
+  gap: 16px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-weight: 600;
+  color: var(--navy);
+  font-size: 0.98rem;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid #d5c7ba;
+  padding: 12px 14px;
+  font-size: 0.98rem;
+  background: #ffffff;
+  color: var(--navy);
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  outline: 2px solid rgba(242, 183, 5, 0.35);
+  border-color: var(--gold);
+}
+
+.form-field--full {
+  grid-column: 1 / -1;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.form-status {
+  margin-top: 10px;
+  font-size: 0.96rem;
+  color: var(--navy);
+}
+
+.form-status.is-error {
+  color: var(--maroon);
+}
+
+.sr-only-field {
+  position: absolute;
+  left: -9999px;
+  height: 0;
+  overflow: hidden;
+}
+
+.form-note {
+  margin-top: 16px;
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+/* ========== Map Panel ========== */
+
+.contact-map-panel .map-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 26px;
+  box-shadow: 0 12px 28px rgba(44, 62, 80, 0.1);
+  border: 1px solid #f0e2d6;
+}
+
+.contact-map-panel h3 {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--maroon);
+  margin-bottom: 12px;
+}
+
+.map-wrap {
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #e9ded3;
+  border: 2px solid var(--gold);
+  aspect-ratio: 4 / 3;
+  margin: 16px 0 18px;
+}
+
+.map-iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
+
+.direction-card {
+  background: #f7f1ea;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.direction-card h4 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 10px;
+}
+
+/* ========== Notice ========== */
+
+.contact-notice .notification {
+  background: #fff9e3;
+  border-left: 7px solid var(--gold);
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(44, 62, 80, 0.1);
+  padding: 24px 26px;
+  color: var(--navy);
+}
+
+.contact-notice .notification h4 {
+  margin: 0 0 10px 0;
+  color: var(--maroon);
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.contact-notice .notification p {
+  margin: 0;
+  color: #374151;
+  font-size: 1.02rem;
+  line-height: 1.7;
+}
+
+/* ========== Responsive ========== */
+
+@media (max-width: 1000px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-split {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .contact-page .section-title {
+    font-size: 1.85rem;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-form-panel,
+  .contact-map-panel .map-card {
+    padding: 24px;
+  }
+
+  .map-wrap {
+    aspect-ratio: 3 / 2;
+  }
+}
+
+@media (max-width: 600px) {
+  .contact-page .contact-section {
+    padding: 70px 0;
+  }
+
+  .contact-card {
+    padding: 20px;
+  }
+
+  .contact-notice .notification {
+    padding: 18px;
+  }
+}

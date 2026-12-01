@@ -1,0 +1,256 @@
+/* ===============================
+   MISSION SECTION
+================================ */
+
+.about-page .hero-short {
+  min-height: clamp(150px, 22vh, 200px);
+  padding: clamp(38px, 4.5vw, 54px) 20px clamp(30px, 4vw, 44px);
+}
+
+.about-page .content-section:first-of-type {
+  padding: 56px 0 96px;
+}
+
+.about-page .content-section:first-of-type .section-title {
+  margin-bottom: 16px;
+}
+
+.about-page .our-mission {
+  margin: 24px auto 40px;
+  gap: 32px;
+}
+
+.about-page .mission-heading {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+.about-page .mission-content p {
+  padding: 16px 18px;
+  margin-bottom: 14px;
+  font-size: 1rem;
+}
+
+.about-page .mission-image {
+  max-width: 440px;
+  height: 320px;
+}
+
+.our-mission {
+  display: flex;
+  gap: 44px;
+  justify-content: center;
+  align-items: stretch;
+  max-width: 1160px;
+  margin: 56px auto 64px;
+  padding: 0 16px;
+}
+
+.mission-content {
+  flex: 1 1 420px;
+  max-width: 620px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.mission-heading {
+  font-size: 1.2rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--maroon);
+  margin-bottom: 10px;
+}
+
+.mission-content p {
+  background: var(--beige);
+  border-left: 6px solid var(--gold);
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-bottom: 18px;
+  color: var(--navy);
+  font-size: 1.05rem;
+  line-height: 1.65;
+  box-shadow: 0 4px 14px rgba(44,62,80,0.08);
+}
+
+.mission-image-wrapper {
+  flex: 1 1 380px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mission-image {
+  width: 100%;
+  max-width: 480px;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 18px;
+  box-shadow: 0 14px 40px rgba(44,62,80,0.2);
+}
+
+/* ===============================
+   VISION SECTION
+================================ */
+
+.vision-content {
+  max-width: 1200px;
+  margin: 0 auto 64px;
+  padding: 0 16px;
+}
+
+.vision-headline {
+  font-size: 1.4rem;
+  font-weight: 900;
+  color: var(--navy);
+  margin-bottom: 14px;
+}
+
+.vision-content > p {
+  font-size: 1.08rem;
+  max-width: 680px;
+  margin-bottom: 36px;
+  color: #3b3b3b;
+}
+
+.vision-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 28px;
+}
+
+.vision-card {
+  background: var(--beige);
+  border-radius: 16px;
+  padding: 26px 22px;
+  border-left: 6px solid var(--gold);
+  box-shadow: 0 6px 18px rgba(44,62,80,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.vision-card:hover {
+  transform: translateY(-4px);
+  border-left-color: var(--maroon);
+  box-shadow: 0 14px 36px rgba(44,62,80,0.18);
+}
+
+.vision-heading {
+  font-size: 1.15rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+  color: var(--maroon);
+}
+
+.vision-card p {
+  font-size: 1.02rem;
+  line-height: 1.65;
+  color: var(--navy);
+}
+
+/* ===============================
+   PARTNERS MARQUEE
+================================ */
+
+.partners-marquee {
+  overflow: hidden;
+  background: #f8f9fa;
+  padding: 40px 0;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(44,62,80,0.1);
+  margin: 0 auto 72px;
+  position: relative;
+}
+
+.marquee-track {
+  display: inline-flex;
+  align-items: center;
+  gap: 80px;
+  animation: marquee 28s linear infinite;
+  width: max-content;
+  min-width: 100%;
+  padding-right: 80px;
+  will-change: transform;
+}
+
+.partner-logo {
+  height: 140px;
+  padding: 20px 36px;
+  background: var(--white);
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(44,62,80,0.12);
+  object-fit: contain;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.partner-logo:hover {
+  transform: scale(1.05);
+  filter: contrast(1.15);
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.partners-marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 900px) {
+  .about-page .content-section:first-of-type {
+    padding: 52px 0 80px;
+  }
+
+  .about-page .our-mission {
+    margin: 20px auto 32px;
+  }
+
+  .about-page .mission-image {
+    height: 260px;
+    max-width: 520px;
+  }
+
+  .our-mission {
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .mission-image {
+    height: auto;
+  }
+
+  .partner-logo {
+    height: 90px;
+    padding: 14px 22px;
+  }
+
+  .marquee-track {
+    gap: 48px;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-page .hero-short {
+    min-height: 160px;
+    padding: 44px 16px 36px;
+  }
+
+  .about-page .mission-content p {
+    font-size: 0.98rem;
+  }
+
+  .partner-logo {
+    height: 60px;
+    padding: 8px 12px;
+  }
+
+  .marquee-track {
+    gap: 24px;
+  }
+}

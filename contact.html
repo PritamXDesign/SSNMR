@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en" data-motion="force">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact SSNMR Dumka for admissions counseling, course details, campus visits, and inquiries. Call, email, or submit the form.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#2c3e50">
+    <meta property="og:title" content="Contact Us - Sanmat School of Nursing &amp; Medical Research">
+    <meta property="og:description" content="Reach SSNMR for admissions guidance, course details, and campus visits in Dumka, Jharkhand.">
+    <meta property="og:image" content="https://ssnmr.in/media/Hero.webp">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Sanmat School of Nursing &amp; Medical Research">
+    <meta property="og:locale" content="en_IN">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Contact SSNMR">
+    <meta name="twitter:description" content="Admissions support and campus visit details for SSNMR Dumka.">
+    <meta name="twitter:image" content="https://ssnmr.in/media/Hero.webp">
+    <title>Contact Us - Sanmat School of Nursing &amp; Medical Research</title>
+    <link rel="icon" href="media/logo.webp">
+    <link rel="apple-touch-icon" href="media/logo.webp">
+    <link rel="canonical" href="https://ssnmr.in/contact.html">
+    <link rel="stylesheet" href="Global.css">
+    <link rel="stylesheet" href="Layout.css">
+    <link rel="stylesheet" href="Components.css">
+    <link rel="stylesheet" href="Contact.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo-container">
+                <img src="media/logo.webp" alt="SSNMR Logo" class="logo">
+            </div>
+            <div class="header-info">
+                <div class="institution-name">Sanmat School of Nursing &amp; Medical Research</div>
+                    <div class="subtitle">
+                        Affiliated to : Sidho Kanhu Murmu University (SKMU), Dumka, Jharkhand
+                    </div>
+                <div class="subtitle">
+                    Jharkhand Nurses Registration Council (JNRC)
+                </div>
+                <div class="address">
+                    Address: LIC Colony (Near State Bank of India), DC Chowk, Dumka, Jharkhand-814101
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-content">
+            <button class="burger-menu" id="burgerMenu" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="admission.html">Admission</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="facilities.html">Facilities</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero hero-short">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Contact Us</h1>
+            <p class="hero-subtitle">We're Here to Help</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <main class="contact-page">
+        <section class="contact-section contact-intro">
+            <div class="container">
+                <header class="section-heading">
+                    <h2 class="section-title">Reach the Admissions Team</h2>
+                    <p class="section-lede">
+                        Whether you are exploring ANM, GNM, or B.Sc. Nursing, our staff is here to guide you with clear information
+                        about courses, eligibility, and campus life.
+                    </p>
+                </header>
+                <div class="contact-grid">
+                    <article class="contact-card">
+                        <h3>Campus Address</h3>
+                        <p>LIC Colony (Near State Bank of India), DC Chowk, Dumka, Jharkhand-814101</p>
+                        <p class="contact-muted">Landmark: DC Chowk, beside State Bank of India.</p>
+                    </article>
+                    <article class="contact-card contact-card--highlight">
+                        <h3>Call or Email</h3>
+                        <p><strong>Phone:</strong> <a href="tel:+919102628082">+91 9102628082</a></p>
+                        <p><strong>Email:</strong> <a href="mailto:admission@ssnmr.in">admission@ssnmr.in</a></p>
+                        <p class="contact-muted">Admissions, fee structure, hostel availability, and course counseling.</p>
+                        <div class="contact-actions">
+                            <a class="btn-primary" href="tel:+919102628082">Call Us</a>
+                            <a class="btn-secondary" href="mailto:admission@ssnmr.in">Email Us</a>
+                        </div>
+                    </article>
+                    <article class="contact-card">
+                        <h3>Visit the Campus</h3>
+                        <ul class="contact-list">
+                            <li>Walk-in guidance available on working days.</li>
+                            <li>Campus tours can be arranged by appointment.</li>
+                            <li>Visitor parking and accessible entry are available.</li>
+                        </ul>
+                        <p class="contact-muted">Please call ahead to confirm timing before visiting.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section contact-connect">
+            <div class="container">
+                <div class="contact-split">
+                    <div class="contact-form-panel">
+                        <h2 class="section-title">Send an Inquiry</h2>
+                        <p class="section-lede">
+                            Share your details and we will get back to you with the right program information.
+                        </p>
+                        <form id="contactForm" class="contact-form" action="/api/contact" method="post">
+                            <label class="form-field form-field--full sr-only-field">
+                                Company (Leave this field empty)
+                                <input type="text" name="company" tabindex="-1" autocomplete="off">
+                            </label>
+                            <label class="form-field form-field--full">
+                                Full Name
+                                <input type="text" name="name" required>
+                            </label>
+                            <div class="form-row">
+                                <label class="form-field">
+                                    Phone Number
+                                    <input type="tel" name="phone" required>
+                                </label>
+                                <label class="form-field">
+                                    Course of Interest
+                                    <select name="course" required>
+                                        <option value="">Select a program</option>
+                                        <option>ANM</option>
+                                        <option>GNM</option>
+                                        <option>B.Sc. Nursing</option>
+                                        <option>Admission Query</option>
+                                    </select>
+                                </label>
+                            </div>
+                            <label class="form-field form-field--full">
+                                Email Address
+                                <input type="email" name="email" required>
+                            </label>
+                            <label class="form-field form-field--full">
+                                Message
+                                <textarea name="message" rows="5" required></textarea>
+                            </label>
+                            <div class="form-actions">
+                                <button type="submit" class="btn-primary">Submit Inquiry</button>
+                            </div>
+                            <p class="form-status" role="status" aria-live="polite"></p>
+                        </form>
+                        <p class="form-note">
+                            We respond during business days. For urgent queries, please call the admissions number.
+                        </p>
+                    </div>
+
+                    <div class="contact-map-panel">
+                        <div class="map-card">
+                            <h3>Find Us on the Map</h3>
+                            <p class="contact-muted">Sanmat School of Nursing &amp; Medical Research, Dumka, Jharkhand.</p>
+                            <div class="map-wrap">
+                                <iframe
+                                class="map-iframe"
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5550.95441915577!2d87.25006929104117!3d24.259767722442437!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f0b7c5f935c53d%3A0xf7247da850dcf15f!2sSanmat%20school%20of%20Nursing%20and%20Medical%20Research!5e1!3m2!1sen!2sin!4v1763636070464!5m2!1sen!2sin"
+                                allowfullscreen
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade">
+                                </iframe>
+                            </div>
+                            <div class="direction-card">
+                                <h4>Landmark &amp; Access</h4>
+                                <ul class="contact-list">
+                                    <li>Near State Bank of India, DC Chowk, Dumka.</li>
+                                    <li>Use the embedded map for navigation guidance.</li>
+                                    <li>Ask for “Sanmat School of Nursing &amp; Medical Research.”</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section contact-notice">
+            <div class="container">
+                <div class="notification">
+                    <h4>Admissions Support</h4>
+                    <p>
+                        We help with course details, eligibility, fee structure, hostel availability, and campus visits.
+                        Keep your academic documents ready for faster guidance when you visit the office.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="media/logo.webp" alt="Sanmat Logo" class="footer-logo" loading="lazy" decoding="async">
+                    <h3>Sanmat School of Nursing &amp; Medical Research</h3>
+                    <p>Excellence in Nursing Education</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="admission.html">Admission</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="facilities.html">Facilities</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📍 Nursing College Campus, DC Chowk, Dumka, Jharkhand</p>
+                    <p>JNRC Recognized Nursing College</p>
+                    <p>📞 +91 9102628082</p>
+                    <p>✉️ admission@ssnmr.in</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sanmat School of Nursing &amp; Medical Research. All rights reserved.</p>
+</div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script type="module" src="firebase-init.js"></script>
+</body>
+</html>
